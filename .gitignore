@@ -1,3 +1,6 @@
 .idea/*
 .venv/*
 data/*
+!data/*.rda
+.Rproj.user
+.Rhistory
