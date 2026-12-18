@@ -9,7 +9,6 @@ __pycache__/
 
 # pipeline outputs are rebuilt by the data-raw scripts; keep the frozen test and the small summaries
 data-raw/out/*
-!data-raw/out/ref_*_ms.tsv
 !data-raw/out/frozen/
 !data-raw/out/*.txt
 !data-raw/out/depth_ladder.tsv
