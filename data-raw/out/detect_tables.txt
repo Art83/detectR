@@ -1,0 +1,255 @@
+DETECT TABLES
+
+detect_protein   rows 20,431  attributable 16,603  inference_limited 3,364  inference_locked 464
+detect_context   rows 1,866,584  proteins 20,431  contexts 94
+detect_consensus rows 224,741  fluid and workflow pairs 11
+detect_rules     rows 94
+
+consensus, studies per workflow and proteins routine in all, some, none of them:
+  csf    bead enrichment (ENRICH-iST)             studies 1  depth 2331-2331  all 2,625  some     0  none 17,806
+  csf    neat                                     studies 7  depth 665-1379  all   540  some 1,429  none 18,462
+  csf    ultracentrifugation fraction             studies 1  depth 804-804  all   804  some     0  none 19,627
+  plasma Mag-Net                                  studies 2  depth 1135-1717  all   889  some 1,074  none 18,468
+  plasma Top14 with HiRIEF fractionation (TMT)    studies 1  depth 1803-1803  all 1,803  some     0  none 18,628
+  plasma acid precipitation                       studies 2  depth 770-771  all   556  some   429  none 19,446
+  plasma bead enrichment (ENRICH-iST)             studies 1  depth 1656-1656  all 1,656  some     0  none 18,775
+  plasma bead enrichment (ENRICHplus)             studies 2  depth 2103-2122  all 1,519  some 1,187  none 17,725
+  plasma immunodepletion (Top14)                  studies 1  depth 1506-1506  all 1,506  some     0  none 18,925
+  plasma nanoparticle (Proteograph XT)            studies 4  depth 2871-4432  all 2,477  some 2,676  none 15,278
+  plasma neat                                     studies 7  depth 200-586  all   179  some   575  none 19,677
+
+consensus spot checks (studies routine of studies):
+  NPTX2  csf neat: 7/7  plasma immunodepletion (Top14): 1/1  plasma nanoparticle (Proteograph XT): 0/4  plasma neat: 0/7
+  GFAP   csf neat: 1/7  plasma immunodepletion (Top14): 0/1  plasma nanoparticle (Proteograph XT): 0/4  plasma neat: 0/7
+  NEFL   csf neat: 0/7  plasma immunodepletion (Top14): 0/1  plasma nanoparticle (Proteograph XT): 0/4  plasma neat: 0/7
+  IL6    csf neat: 0/7  plasma immunodepletion (Top14): 0/1  plasma nanoparticle (Proteograph XT): 0/4  plasma neat: 0/7
+
+checks:
+  one call per row: True
+  rule rows match contexts: True
+
+calls by context:
+  call                                                     routine  near_limit  shared_only  not_seen  unattributable      n
+  reference          context                                                                                                
+  bader_pd           csf_control                              1357         416           43     18213             402  20431
+  beimers2025        plasma_acid_depleted                      765          28           56     19180             402  20431
+                     plasma_enrichplus                        2117          67          122     17723             402  20431
+                     plasma_magnet                            1131           9           81     18808             402  20431
+                     plasma_neat                               549          13           43     19424             402  20431
+                     plasma_seer_xt                           4424          53          101     15451             402  20431
+  bizzarri2025       plasma_neat                               298         116          192     19423             402  20431
+  borras2026         csf_enrich150_astral30                   1922          50          683     17374             402  20431
+                     csf_enrich150_astral60                   1637          65          569     17758             402  20431
+                     csf_enrich150_eclipse                    1364         101          369     18195             402  20431
+                     csf_enrich500_astral30                   2331         108          772     16818             402  20431
+                     csf_enrich500_astral60                   1973         150          641     17265             402  20431
+                     csf_enrich500_eclipse                    1631         189          428     17781             402  20431
+                     csf_enrich50_astral30                    1556         113          657     17703             402  20431
+                     csf_enrich50_astral60                    1392          94          569     17974             402  20431
+                     csf_enrich50_eclipse                      895         120          281     18733             402  20431
+                     csf_neat_astral30                         627         117          327     18958             402  20431
+                     csf_neat_astral60                         439         140          200     19250             402  20431
+                     csf_neat_eclipse                          948          39          274     18768             402  20431
+  carlyle2017        brain_amygdala                           2171        1186          860     15812             402  20431
+                     brain_amygdala_fractionated              7443           0         1050     11536             402  20431
+                     brain_cerebellar_cortex                  2855        1294          938     14942             402  20431
+                     brain_cerebellar_cortex_fractionated     7837           0         1113     11079             402  20431
+                     brain_dlpfc                              2748        1302          952     15027             402  20431
+                     brain_dlpfc_fractionated                 7387           0         1080     11562             402  20431
+                     brain_hippocampus                        2718        1317          927     15067             402  20431
+                     brain_hippocampus_fractionated           7609           0         1099     11321             402  20431
+                     brain_md_thalamus                        2649        1267          888     15225             402  20431
+                     brain_md_thalamus_fractionated           7344           0         1078     11607             402  20431
+                     brain_striatum                           2618        1209          878     15324             402  20431
+                     brain_striatum_fractionated              7534           0         1128     11367             402  20431
+                     brain_v1_cortex                          2624        1171          906     15328             402  20431
+                     brain_v1_cortex_fractionated             7788           0         1109     11132             402  20431
+  dellar2024         csf_control                              1086         120          227     18596             402  20431
+  gtex               cerebral_cortex                          7906         331            0      6577             224  15038
+                     colon                                    9810         195            0      4809             224  15038
+                     heart                                   10051         116            0      4647             224  15038
+                     liver                                    8700         292            0      5822             224  15038
+                     lung                                     9086         264            0      5464             224  15038
+                     pancreas                                 8980         334            0      5500             224  15038
+                     skin                                     9782         196            0      4836             224  15038
+                     spleen                                   8935         425            0      5454             224  15038
+                     stomach                                  9368         259            0      5187             224  15038
+                     testis                                   8082         439            0      6293             224  15038
+  monneuse2026       plasma_enrich                            1656        1029          826     16518             402  20431
+                     plasma_neat                               585         472          418     18554             402  20431
+                     plasma_pcan                               770         667          374     18218             402  20431
+                     plasma_seer                              4037        1892         1303     12797             402  20431
+                     plasma_top14                             1506         594          725     17204             402  20431
+  mun2023            csf_control                              1170         353          331     18175             402  20431
+  nielsen2025        csf_control                               664         685          515     18165             402  20431
+  nielsen2025_plasma plasma_neat                               200         154          292     19383             402  20431
+  peptideatlas       whole_body                              14444           0            0      5585             402  20431
+  pxd026802          csf_soluble_control                       791          55           47     19136             402  20431
+  pxd044274          csf_control                              1311         204          330     18184             402  20431
+  pxd066727          plasma_neat                               516         212           29     19272             402  20431
+  roger2025          plasma_neat                               273         198          211     19347             402  20431
+                     plasma_seer                              2871         883          966     15309             402  20431
+  roger2025_methods  plasma_enrichplus                        2103         626          783     16517             402  20431
+                     plasma_magnet                            1717         389          486     17437             402  20431
+                     plasma_neat                               420         402          373     18834             402  20431
+                     plasma_seer                              3491         402          885     15251             402  20431
+  scalia2025         csf_control                              1378        1104          691     16856             402  20431
+  sissala2025        plasma_depleted_hirief_tmt               1783         755          366     17125             402  20431
+  wang2019           adipose                                  7377           0          841     11811             402  20431
+                     adrenal_gland                            9519           0         1099      9411             402  20431
+                     appendix                                 7125           0          886     12018             402  20431
+                     bone_marrow                              4267           0          474     15288             402  20431
+                     brain                                    9646           0         1011      9372             402  20431
+                     colon                                    8822           0          930     10277             402  20431
+                     duodenum                                 9614           0         1009      9406             402  20431
+                     endometrium                              8749           0         1006     10274             402  20431
+                     esophagus                                8023           0          983     11023             402  20431
+                     fallopian_tube                           9923           0          978      9128             402  20431
+                     gallbladder                              8512           0          945     10572             402  20431
+                     heart                                    7677           0          925     11427             402  20431
+                     kidney                                   8459           0         1006     10564             402  20431
+                     liver                                    8932           0         1013     10084             402  20431
+                     lung                                    10429           0         1146      8454             402  20431
+                     lymph_node                               8199           0          977     10853             402  20431
+                     ovary                                    8370           0          863     10796             402  20431
+                     pancreas                                 6750           0          837     12442             402  20431
+                     placenta                                 8935           0         1052     10042             402  20431
+                     prostate                                 8379           0          829     10821             402  20431
+                     rectum                                   8707           0          937     10385             402  20431
+                     salivary_gland                           9136           0         1010      9883             402  20431
+                     small_intestine                          9583           0          991      9455             402  20431
+                     smooth_muscle                            8370           0         1070     10589             402  20431
+                     spleen                                   7886           0         1000     11143             402  20431
+                     stomach                                  9157           0          987      9885             402  20431
+                     testis                                   9355           0          967      9707             402  20431
+                     thyroid                                  8569           0         1112     10348             402  20431
+                     tonsil                                   9567           0         1304      9158             402  20431
+                     urinary_bladder                          8203           0          980     10846             402  20431
+
+reproduces the loaders (detected = unique in at least half the replicates):
+  bader_pd     csf_control                          detected  1,362  of which unattributable   5
+  beimers2025  plasma_acid_depleted                 detected    770  of which unattributable   5
+  beimers2025  plasma_enrichplus                    detected  2,122  of which unattributable   5
+  beimers2025  plasma_magnet                        detected  1,135  of which unattributable   4
+  beimers2025  plasma_neat                          detected    555  of which unattributable   6
+  beimers2025  plasma_seer_xt                       detected  4,432  of which unattributable   8
+  bizzarri2025 plasma_neat                          detected    299  of which unattributable   1
+  borras2026   csf_enrich150_astral30               detected  1,922  of which unattributable   0
+  borras2026   csf_enrich150_astral60               detected  1,637  of which unattributable   0
+  borras2026   csf_enrich150_eclipse                detected  1,364  of which unattributable   0
+  borras2026   csf_enrich500_astral30               detected  2,331  of which unattributable   0
+  borras2026   csf_enrich500_astral60               detected  1,973  of which unattributable   0
+  borras2026   csf_enrich500_eclipse                detected  1,631  of which unattributable   0
+  borras2026   csf_enrich50_astral30                detected  1,556  of which unattributable   0
+  borras2026   csf_enrich50_astral60                detected  1,392  of which unattributable   0
+  borras2026   csf_enrich50_eclipse                 detected    895  of which unattributable   0
+  borras2026   csf_neat_astral30                    detected    628  of which unattributable   1
+  borras2026   csf_neat_astral60                    detected    440  of which unattributable   1
+  borras2026   csf_neat_eclipse                     detected    949  of which unattributable   1
+  carlyle2017  brain_amygdala                       detected  2,173  of which unattributable   2
+  carlyle2017  brain_amygdala_fractionated          detected  7,451  of which unattributable   8
+  carlyle2017  brain_cerebellar_cortex              detected  2,859  of which unattributable   4
+  carlyle2017  brain_cerebellar_cortex_fractionated detected  7,843  of which unattributable   6
+  carlyle2017  brain_dlpfc                          detected  2,750  of which unattributable   2
+  carlyle2017  brain_dlpfc_fractionated             detected  7,394  of which unattributable   7
+  carlyle2017  brain_hippocampus                    detected  2,720  of which unattributable   2
+  carlyle2017  brain_hippocampus_fractionated       detected  7,615  of which unattributable   6
+  carlyle2017  brain_md_thalamus                    detected  2,651  of which unattributable   2
+  carlyle2017  brain_md_thalamus_fractionated       detected  7,349  of which unattributable   5
+  carlyle2017  brain_striatum                       detected  2,620  of which unattributable   2
+  carlyle2017  brain_striatum_fractionated          detected  7,542  of which unattributable   8
+  carlyle2017  brain_v1_cortex                      detected  2,626  of which unattributable   2
+  carlyle2017  brain_v1_cortex_fractionated         detected  7,791  of which unattributable   3
+  dellar2024   csf_control                          detected  1,087  of which unattributable   1
+  monneuse2026 plasma_enrich                        detected  1,656  of which unattributable   0
+  monneuse2026 plasma_neat                          detected    586  of which unattributable   1
+  monneuse2026 plasma_pcan                          detected    771  of which unattributable   1
+  monneuse2026 plasma_seer                          detected  4,037  of which unattributable   0
+  monneuse2026 plasma_top14                         detected  1,506  of which unattributable   0
+  mun2023      csf_control                          detected  1,172  of which unattributable   2
+  nielsen2025  csf_control                          detected    665  of which unattributable   1
+  nielsen2025_plasma plasma_neat                          detected    200  of which unattributable   0
+  pxd026802    csf_soluble_control                  detected    804  of which unattributable  13
+  pxd044274    csf_control                          detected  1,313  of which unattributable   2
+  pxd066727    plasma_neat                          detected    522  of which unattributable   6
+  roger2025    plasma_neat                          detected    273  of which unattributable   0
+  roger2025    plasma_seer                          detected  2,871  of which unattributable   0
+  roger2025_methods plasma_enrichplus                    detected  2,103  of which unattributable   0
+  roger2025_methods plasma_magnet                        detected  1,717  of which unattributable   0
+  roger2025_methods plasma_neat                          detected    420  of which unattributable   0
+  roger2025_methods plasma_seer                          detected  3,492  of which unattributable   1
+  scalia2025   csf_control                          detected  1,379  of which unattributable   1
+  sissala2025  plasma_depleted_hirief_tmt           detected  1,803  of which unattributable  20
+  wang2019     adipose                              detected  7,380  of which unattributable   3
+  wang2019     adrenal_gland                        detected  9,528  of which unattributable   9
+  wang2019     appendix                             detected  7,130  of which unattributable   5
+  wang2019     bone_marrow                          detected  4,269  of which unattributable   2
+  wang2019     brain                                detected  9,654  of which unattributable   8
+  wang2019     colon                                detected  8,829  of which unattributable   7
+  wang2019     duodenum                             detected  9,624  of which unattributable  10
+  wang2019     endometrium                          detected  8,757  of which unattributable   8
+  wang2019     esophagus                            detected  8,030  of which unattributable   7
+  wang2019     fallopian_tube                       detected  9,932  of which unattributable   9
+  wang2019     gallbladder                          detected  8,519  of which unattributable   7
+  wang2019     heart                                detected  7,684  of which unattributable   7
+  wang2019     kidney                               detected  8,465  of which unattributable   6
+  wang2019     liver                                detected  8,940  of which unattributable   8
+  wang2019     lung                                 detected 10,437  of which unattributable   8
+  wang2019     lymph_node                           detected  8,205  of which unattributable   6
+  wang2019     ovary                                detected  8,374  of which unattributable   4
+  wang2019     pancreas                             detected  6,753  of which unattributable   3
+  wang2019     placenta                             detected  8,945  of which unattributable  10
+  wang2019     prostate                             detected  8,387  of which unattributable   8
+  wang2019     rectum                               detected  8,713  of which unattributable   6
+  wang2019     salivary_gland                       detected  9,146  of which unattributable  10
+  wang2019     small_intestine                      detected  9,594  of which unattributable  11
+  wang2019     smooth_muscle                        detected  8,380  of which unattributable  10
+  wang2019     spleen                               detected  7,891  of which unattributable   5
+  wang2019     stomach                              detected  9,168  of which unattributable  11
+  wang2019     testis                               detected  9,361  of which unattributable   6
+  wang2019     thyroid                              detected  8,578  of which unattributable   9
+  wang2019     tonsil                               detected  9,576  of which unattributable   9
+  wang2019     urinary_bladder                      detected  8,210  of which unattributable   7
+
+handling contaminants flagged: 130 proteins (KRT86, KRT34, KRT36, KRT37, KRT38, KRT75, KRT1, KRT10, FLG, KRTAP5-9, KRT9, KRT2, ...)
+
+GTEx not_seen with IHC present, split by the tissue cut-off:
+  cerebral_cortex  not seen 3,453  above cut-off 2,155
+  colon            not seen 2,388  above cut-off 1,861
+  heart            not seen 1,728  above cut-off 1,385
+  liver            not seen 2,088  above cut-off 1,573
+  lung             not seen 2,337  above cut-off 1,755
+  pancreas         not seen 2,378  above cut-off 1,787
+  skin             not seen 2,178  above cut-off 1,692
+  spleen           not seen 1,739  above cut-off 1,292
+  stomach          not seen 2,492  above cut-off 1,882
+  testis           not seen 3,830  above cut-off 2,369
+
+GTEx measured rows 93,551, near limit by TMT value below -3 log2 against the reference pool 2,851 (3.0%)
+  share near limit by IHC call: absent 9.7%  present 0.7%  unscored 2.0%
+  threshold sweep, share of measured rows that would be near limit (IHC present / absent): -2: 2.6% / 18.8%  -3: 0.7% / 9.7%  -4: 0.2% / 4.1%  -5: 0.1% / 1.3%
+
+inference_locked 464: every peptide shared 402, no peptide in the window 62 (these take their call from the reference)
+  no-peptide proteins, calls by reference: bader_pd: not_seen 59, near_limit 2, routine 1  beimers2025: not_seen 303, routine 7  bizzarri2025: not_seen 61, near_limit 1  borras2026: not_seen 744  carlyle2017: not_seen 854, routine 14  dellar2024: not_seen 62  gtex: not_seen 160  monneuse2026: not_seen 298, near_limit 8, shared_only 2, routine 2  mun2023: not_seen 61, near_limit 1  nielsen2025: not_seen 61, near_limit 1  nielsen2025_plasma: not_seen 61, near_limit 1  peptideatlas: not_seen 53, routine 9  pxd026802: not_seen 61, routine 1  pxd044274: not_seen 62  pxd066727: not_seen 61, routine 1  roger2025: not_seen 121, shared_only 3  roger2025_methods: not_seen 243, shared_only 3, near_limit 1, routine 1  scalia2025: not_seen 55, shared_only 4, near_limit 2, routine 1  sissala2025: not_seen 58, near_limit 3, shared_only 1  wang2019: not_seen 1826, routine 33, shared_only 1
+
+spot checks (context: call):
+  KRT9 KRT9 P35527
+    csf_control:routine  plasma_acid_depleted:routine  plasma_enrichplus:routine  plasma_magnet:routine  plasma_neat:routine  plasma_seer_xt:routine  plasma_neat:near_limit  csf_enrich150_astral30:routine  csf_enrich150_astral60:routine  csf_enrich150_eclipse:routine  csf_enrich500_astral30:routine  csf_enrich500_astral60:routine  csf_enrich500_eclipse:routine  csf_enrich50_astral30:routine  csf_enrich50_astral60:routine  csf_enrich50_eclipse:routine  csf_neat_astral30:routine  csf_neat_astral60:routine  csf_neat_eclipse:routine  brain_amygdala:near_limit  brain_amygdala_fractionated:not_seen  brain_cerebellar_cortex:near_limit  brain_cerebellar_cortex_fractionated:routine  brain_dlpfc:near_limit  brain_dlpfc_fractionated:not_seen  brain_hippocampus:near_limit  brain_hippocampus_fractionated:routine  brain_md_thalamus:near_limit  brain_md_thalamus_fractionated:routine  brain_striatum:near_limit  brain_striatum_fractionated:not_seen  brain_v1_cortex:near_limit  brain_v1_cortex_fractionated:not_seen  csf_control:routine  plasma_enrich:routine  plasma_neat:routine  plasma_pcan:routine  plasma_seer:routine  plasma_top14:routine  csf_control:routine  csf_control:routine  plasma_neat:routine  csf_soluble_control:routine  csf_control:routine  plasma_neat:routine  plasma_neat:routine  plasma_seer:routine  plasma_enrichplus:routine  plasma_magnet:routine  plasma_neat:routine  plasma_seer:routine  csf_control:routine  plasma_depleted_hirief_tmt:routine  adipose:routine  adrenal_gland:routine  appendix:routine  bone_marrow:routine  brain:routine  colon:routine  duodenum:routine  endometrium:routine  esophagus:routine  fallopian_tube:routine  gallbladder:routine  heart:routine  kidney:routine  liver:routine  lung:routine  lymph_node:routine  ovary:routine  pancreas:routine  placenta:routine  prostate:routine  rectum:routine  salivary_gland:routine  small_intestine:routine  smooth_muscle:routine  spleen:routine  stomach:routine  testis:routine  thyroid:routine  tonsil:routine  urinary_bladder:routine  cerebral_cortex:routine  colon:routine  heart:routine  liver:routine  lung:routine  pancreas:routine  skin:routine  spleen:routine  stomach:routine  testis:routine  whole_body:routine
+  MAPT MAPT P10636
+    csf_control:routine  plasma_acid_depleted:not_seen  plasma_enrichplus:not_seen  plasma_magnet:not_seen  plasma_neat:not_seen  plasma_seer_xt:not_seen  plasma_neat:not_seen  csf_enrich150_astral30:routine  csf_enrich150_astral60:routine  csf_enrich150_eclipse:routine  csf_enrich500_astral30:routine  csf_enrich500_astral60:routine  csf_enrich500_eclipse:routine  csf_enrich50_astral30:routine  csf_enrich50_astral60:routine  csf_enrich50_eclipse:not_seen  csf_neat_astral30:not_seen  csf_neat_astral60:not_seen  csf_neat_eclipse:not_seen  brain_amygdala:routine  brain_amygdala_fractionated:routine  brain_cerebellar_cortex:routine  brain_cerebellar_cortex_fractionated:routine  brain_dlpfc:routine  brain_dlpfc_fractionated:routine  brain_hippocampus:routine  brain_hippocampus_fractionated:routine  brain_md_thalamus:routine  brain_md_thalamus_fractionated:routine  brain_striatum:routine  brain_striatum_fractionated:routine  brain_v1_cortex:routine  brain_v1_cortex_fractionated:routine  csf_control:not_seen  plasma_enrich:not_seen  plasma_neat:not_seen  plasma_pcan:not_seen  plasma_seer:not_seen  plasma_top14:not_seen  csf_control:not_seen  csf_control:not_seen  plasma_neat:not_seen  csf_soluble_control:not_seen  csf_control:not_seen  plasma_neat:not_seen  plasma_neat:not_seen  plasma_seer:not_seen  plasma_enrichplus:not_seen  plasma_magnet:not_seen  plasma_neat:not_seen  plasma_seer:not_seen  csf_control:routine  plasma_depleted_hirief_tmt:not_seen  adipose:routine  adrenal_gland:routine  appendix:routine  bone_marrow:not_seen  brain:routine  colon:routine  duodenum:routine  endometrium:routine  esophagus:routine  fallopian_tube:routine  gallbladder:routine  heart:routine  kidney:routine  liver:routine  lung:routine  lymph_node:routine  ovary:routine  pancreas:routine  placenta:routine  prostate:routine  rectum:routine  salivary_gland:routine  small_intestine:routine  smooth_muscle:routine  spleen:routine  stomach:routine  testis:routine  thyroid:not_seen  tonsil:routine  urinary_bladder:not_seen  cerebral_cortex:routine  colon:routine  heart:routine  liver:routine  lung:routine  pancreas:routine  skin:routine  spleen:near_limit  stomach:routine  testis:routine  whole_body:routine
+  MUC2 MUC2 Q02817
+    csf_control:not_seen  plasma_acid_depleted:not_seen  plasma_enrichplus:not_seen  plasma_magnet:not_seen  plasma_neat:not_seen  plasma_seer_xt:not_seen  plasma_neat:not_seen  csf_enrich150_astral30:not_seen  csf_enrich150_astral60:not_seen  csf_enrich150_eclipse:not_seen  csf_enrich500_astral30:not_seen  csf_enrich500_astral60:not_seen  csf_enrich500_eclipse:not_seen  csf_enrich50_astral30:shared_only  csf_enrich50_astral60:not_seen  csf_enrich50_eclipse:not_seen  csf_neat_astral30:not_seen  csf_neat_astral60:not_seen  csf_neat_eclipse:not_seen  brain_amygdala:not_seen  brain_amygdala_fractionated:not_seen  brain_cerebellar_cortex:not_seen  brain_cerebellar_cortex_fractionated:not_seen  brain_dlpfc:not_seen  brain_dlpfc_fractionated:not_seen  brain_hippocampus:not_seen  brain_hippocampus_fractionated:not_seen  brain_md_thalamus:not_seen  brain_md_thalamus_fractionated:not_seen  brain_striatum:not_seen  brain_striatum_fractionated:not_seen  brain_v1_cortex:not_seen  brain_v1_cortex_fractionated:not_seen  csf_control:not_seen  plasma_enrich:not_seen  plasma_neat:not_seen  plasma_pcan:not_seen  plasma_seer:not_seen  plasma_top14:not_seen  csf_control:not_seen  csf_control:not_seen  plasma_neat:not_seen  csf_soluble_control:not_seen  csf_control:not_seen  plasma_neat:not_seen  plasma_neat:not_seen  plasma_seer:not_seen  plasma_enrichplus:not_seen  plasma_magnet:not_seen  plasma_neat:not_seen  plasma_seer:not_seen  csf_control:not_seen  plasma_depleted_hirief_tmt:near_limit  adipose:routine  adrenal_gland:not_seen  appendix:routine  bone_marrow:not_seen  brain:not_seen  colon:routine  duodenum:routine  endometrium:not_seen  esophagus:not_seen  fallopian_tube:not_seen  gallbladder:shared_only  heart:not_seen  kidney:not_seen  liver:not_seen  lung:shared_only  lymph_node:not_seen  ovary:not_seen  pancreas:routine  placenta:not_seen  prostate:routine  rectum:routine  salivary_gland:routine  small_intestine:routine  smooth_muscle:routine  spleen:not_seen  stomach:routine  testis:not_seen  thyroid:not_seen  tonsil:not_seen  urinary_bladder:routine  cerebral_cortex:near_limit  colon:routine  heart:near_limit  liver:near_limit  lung:near_limit  pancreas:near_limit  skin:near_limit  spleen:near_limit  stomach:near_limit  testis:near_limit  whole_body:routine
+  ALB ALB P02768
+    csf_control:routine  plasma_acid_depleted:routine  plasma_enrichplus:routine  plasma_magnet:routine  plasma_neat:routine  plasma_seer_xt:routine  plasma_neat:routine  csf_enrich150_astral30:routine  csf_enrich150_astral60:routine  csf_enrich150_eclipse:routine  csf_enrich500_astral30:routine  csf_enrich500_astral60:routine  csf_enrich500_eclipse:routine  csf_enrich50_astral30:routine  csf_enrich50_astral60:routine  csf_enrich50_eclipse:routine  csf_neat_astral30:routine  csf_neat_astral60:routine  csf_neat_eclipse:routine  brain_amygdala:routine  brain_amygdala_fractionated:routine  brain_cerebellar_cortex:routine  brain_cerebellar_cortex_fractionated:routine  brain_dlpfc:routine  brain_dlpfc_fractionated:routine  brain_hippocampus:routine  brain_hippocampus_fractionated:routine  brain_md_thalamus:routine  brain_md_thalamus_fractionated:routine  brain_striatum:routine  brain_striatum_fractionated:routine  brain_v1_cortex:routine  brain_v1_cortex_fractionated:routine  csf_control:routine  plasma_enrich:routine  plasma_neat:routine  plasma_pcan:routine  plasma_seer:routine  plasma_top14:routine  csf_control:routine  csf_control:routine  plasma_neat:routine  csf_soluble_control:routine  csf_control:routine  plasma_neat:routine  plasma_neat:routine  plasma_seer:routine  plasma_enrichplus:routine  plasma_magnet:routine  plasma_neat:routine  plasma_seer:routine  csf_control:routine  plasma_depleted_hirief_tmt:routine  adipose:routine  adrenal_gland:routine  appendix:routine  bone_marrow:routine  brain:routine  colon:routine  duodenum:routine  endometrium:routine  esophagus:routine  fallopian_tube:routine  gallbladder:routine  heart:routine  kidney:routine  liver:routine  lung:routine  lymph_node:routine  ovary:routine  pancreas:routine  placenta:routine  prostate:routine  rectum:routine  salivary_gland:routine  small_intestine:routine  smooth_muscle:routine  spleen:routine  stomach:routine  testis:routine  thyroid:routine  tonsil:routine  urinary_bladder:routine  cerebral_cortex:routine  colon:routine  heart:routine  liver:routine  lung:routine  pancreas:routine  skin:routine  spleen:routine  stomach:routine  testis:routine  whole_body:routine
+  C3 C3 P01024
+    csf_control:routine  plasma_acid_depleted:routine  plasma_enrichplus:routine  plasma_magnet:routine  plasma_neat:routine  plasma_seer_xt:routine  plasma_neat:routine  csf_enrich150_astral30:routine  csf_enrich150_astral60:routine  csf_enrich150_eclipse:routine  csf_enrich500_astral30:routine  csf_enrich500_astral60:routine  csf_enrich500_eclipse:routine  csf_enrich50_astral30:routine  csf_enrich50_astral60:routine  csf_enrich50_eclipse:routine  csf_neat_astral30:routine  csf_neat_astral60:routine  csf_neat_eclipse:routine  brain_amygdala:routine  brain_amygdala_fractionated:routine  brain_cerebellar_cortex:routine  brain_cerebellar_cortex_fractionated:routine  brain_dlpfc:routine  brain_dlpfc_fractionated:routine  brain_hippocampus:routine  brain_hippocampus_fractionated:routine  brain_md_thalamus:routine  brain_md_thalamus_fractionated:routine  brain_striatum:routine  brain_striatum_fractionated:routine  brain_v1_cortex:routine  brain_v1_cortex_fractionated:routine  csf_control:routine  plasma_enrich:routine  plasma_neat:routine  plasma_pcan:routine  plasma_seer:routine  plasma_top14:routine  csf_control:routine  csf_control:routine  plasma_neat:routine  csf_soluble_control:routine  csf_control:routine  plasma_neat:routine  plasma_neat:routine  plasma_seer:routine  plasma_enrichplus:routine  plasma_magnet:routine  plasma_neat:routine  plasma_seer:routine  csf_control:routine  plasma_depleted_hirief_tmt:routine  adipose:routine  adrenal_gland:routine  appendix:routine  bone_marrow:routine  brain:routine  colon:routine  duodenum:routine  endometrium:routine  esophagus:routine  fallopian_tube:routine  gallbladder:routine  heart:routine  kidney:routine  liver:routine  lung:routine  lymph_node:routine  ovary:routine  pancreas:routine  placenta:routine  prostate:routine  rectum:routine  salivary_gland:routine  small_intestine:routine  smooth_muscle:routine  spleen:routine  stomach:routine  testis:routine  thyroid:routine  tonsil:routine  urinary_bladder:routine  cerebral_cortex:routine  colon:routine  heart:routine  liver:routine  lung:routine  pancreas:routine  skin:routine  spleen:routine  stomach:routine  testis:routine  whole_body:routine
+  METTL18 METTL18 O95568
+    csf_control:not_seen  plasma_acid_depleted:not_seen  plasma_enrichplus:not_seen  plasma_magnet:not_seen  plasma_neat:not_seen  plasma_seer_xt:not_seen  plasma_neat:shared_only  csf_enrich150_astral30:shared_only  csf_enrich150_astral60:shared_only  csf_enrich150_eclipse:shared_only  csf_enrich500_astral30:shared_only  csf_enrich500_astral60:shared_only  csf_enrich500_eclipse:shared_only  csf_enrich50_astral30:shared_only  csf_enrich50_astral60:shared_only  csf_enrich50_eclipse:shared_only  csf_neat_astral30:shared_only  csf_neat_astral60:shared_only  csf_neat_eclipse:shared_only  brain_amygdala:shared_only  brain_amygdala_fractionated:not_seen  brain_cerebellar_cortex:not_seen  brain_cerebellar_cortex_fractionated:not_seen  brain_dlpfc:not_seen  brain_dlpfc_fractionated:not_seen  brain_hippocampus:not_seen  brain_hippocampus_fractionated:not_seen  brain_md_thalamus:not_seen  brain_md_thalamus_fractionated:not_seen  brain_striatum:not_seen  brain_striatum_fractionated:not_seen  brain_v1_cortex:not_seen  brain_v1_cortex_fractionated:not_seen  csf_control:not_seen  plasma_enrich:shared_only  plasma_neat:shared_only  plasma_pcan:shared_only  plasma_seer:shared_only  plasma_top14:shared_only  csf_control:not_seen  csf_control:shared_only  plasma_neat:shared_only  csf_soluble_control:not_seen  csf_control:not_seen  plasma_neat:not_seen  plasma_neat:shared_only  plasma_seer:not_seen  plasma_enrichplus:shared_only  plasma_magnet:not_seen  plasma_neat:shared_only  plasma_seer:not_seen  csf_control:shared_only  plasma_depleted_hirief_tmt:shared_only  adipose:not_seen  adrenal_gland:routine  appendix:not_seen  bone_marrow:not_seen  brain:routine  colon:not_seen  duodenum:not_seen  endometrium:routine  esophagus:not_seen  fallopian_tube:routine  gallbladder:routine  heart:routine  kidney:not_seen  liver:not_seen  lung:routine  lymph_node:routine  ovary:routine  pancreas:not_seen  placenta:not_seen  prostate:not_seen  rectum:not_seen  salivary_gland:routine  small_intestine:routine  smooth_muscle:not_seen  spleen:not_seen  stomach:routine  testis:not_seen  thyroid:not_seen  tonsil:routine  urinary_bladder:routine  cerebral_cortex:routine  colon:not_seen  heart:routine  liver:not_seen  lung:not_seen  pancreas:not_seen  skin:not_seen  spleen:routine  stomach:not_seen  testis:not_seen  whole_body:routine
+  APOB APOB P04114
+    csf_control:routine  plasma_acid_depleted:routine  plasma_enrichplus:routine  plasma_magnet:routine  plasma_neat:routine  plasma_seer_xt:routine  plasma_neat:routine  csf_enrich150_astral30:routine  csf_enrich150_astral60:routine  csf_enrich150_eclipse:routine  csf_enrich500_astral30:routine  csf_enrich500_astral60:routine  csf_enrich500_eclipse:routine  csf_enrich50_astral30:routine  csf_enrich50_astral60:routine  csf_enrich50_eclipse:routine  csf_neat_astral30:routine  csf_neat_astral60:near_limit  csf_neat_eclipse:near_limit  brain_amygdala:near_limit  brain_amygdala_fractionated:routine  brain_cerebellar_cortex:near_limit  brain_cerebellar_cortex_fractionated:routine  brain_dlpfc:shared_only  brain_dlpfc_fractionated:routine  brain_hippocampus:shared_only  brain_hippocampus_fractionated:routine  brain_md_thalamus:near_limit  brain_md_thalamus_fractionated:routine  brain_striatum:near_limit  brain_striatum_fractionated:routine  brain_v1_cortex:near_limit  brain_v1_cortex_fractionated:routine  csf_control:routine  plasma_enrich:routine  plasma_neat:routine  plasma_pcan:routine  plasma_seer:routine  plasma_top14:routine  csf_control:routine  csf_control:routine  plasma_neat:routine  csf_soluble_control:routine  csf_control:routine  plasma_neat:routine  plasma_neat:routine  plasma_seer:routine  plasma_enrichplus:routine  plasma_magnet:routine  plasma_neat:routine  plasma_seer:routine  csf_control:routine  plasma_depleted_hirief_tmt:routine  adipose:routine  adrenal_gland:routine  appendix:routine  bone_marrow:routine  brain:routine  colon:routine  duodenum:routine  endometrium:routine  esophagus:routine  fallopian_tube:routine  gallbladder:routine  heart:routine  kidney:routine  liver:routine  lung:routine  lymph_node:routine  ovary:routine  pancreas:routine  placenta:routine  prostate:routine  rectum:routine  salivary_gland:routine  small_intestine:routine  smooth_muscle:routine  spleen:routine  stomach:routine  testis:routine  thyroid:routine  tonsil:routine  urinary_bladder:routine  cerebral_cortex:routine  colon:routine  heart:routine  liver:routine  lung:routine  pancreas:routine  skin:routine  spleen:routine  stomach:routine  testis:routine  whole_body:routine
+  locked PE1 GAGE12J A6NER3
+    csf_control:unattributable  plasma_acid_depleted:unattributable  plasma_enrichplus:unattributable  plasma_magnet:unattributable  plasma_neat:unattributable  plasma_seer_xt:unattributable  plasma_neat:unattributable  csf_enrich150_astral30:unattributable  csf_enrich150_astral60:unattributable  csf_enrich150_eclipse:unattributable  csf_enrich500_astral30:unattributable  csf_enrich500_astral60:unattributable  csf_enrich500_eclipse:unattributable  csf_enrich50_astral30:unattributable  csf_enrich50_astral60:unattributable  csf_enrich50_eclipse:unattributable  csf_neat_astral30:unattributable  csf_neat_astral60:unattributable  csf_neat_eclipse:unattributable  brain_amygdala:unattributable  brain_amygdala_fractionated:unattributable  brain_cerebellar_cortex:unattributable  brain_cerebellar_cortex_fractionated:unattributable  brain_dlpfc:unattributable  brain_dlpfc_fractionated:unattributable  brain_hippocampus:unattributable  brain_hippocampus_fractionated:unattributable  brain_md_thalamus:unattributable  brain_md_thalamus_fractionated:unattributable  brain_striatum:unattributable  brain_striatum_fractionated:unattributable  brain_v1_cortex:unattributable  brain_v1_cortex_fractionated:unattributable  csf_control:unattributable  plasma_enrich:unattributable  plasma_neat:unattributable  plasma_pcan:unattributable  plasma_seer:unattributable  plasma_top14:unattributable  csf_control:unattributable  csf_control:unattributable  plasma_neat:unattributable  csf_soluble_control:unattributable  csf_control:unattributable  plasma_neat:unattributable  plasma_neat:unattributable  plasma_seer:unattributable  plasma_enrichplus:unattributable  plasma_magnet:unattributable  plasma_neat:unattributable  plasma_seer:unattributable  csf_control:unattributable  plasma_depleted_hirief_tmt:unattributable  adipose:unattributable  adrenal_gland:unattributable  appendix:unattributable  bone_marrow:unattributable  brain:unattributable  colon:unattributable  duodenum:unattributable  endometrium:unattributable  esophagus:unattributable  fallopian_tube:unattributable  gallbladder:unattributable  heart:unattributable  kidney:unattributable  liver:unattributable  lung:unattributable  lymph_node:unattributable  ovary:unattributable  pancreas:unattributable  placenta:unattributable  prostate:unattributable  rectum:unattributable  salivary_gland:unattributable  small_intestine:unattributable  smooth_muscle:unattributable  spleen:unattributable  stomach:unattributable  testis:unattributable  thyroid:unattributable  tonsil:unattributable  urinary_bladder:unattributable  cerebral_cortex:unattributable  colon:unattributable  heart:unattributable  liver:unattributable  lung:unattributable  pancreas:unattributable  skin:unattributable  spleen:unattributable  stomach:unattributable  testis:unattributable  whole_body:unattributable
+  PE2 SSPOP A2VEC9
+    csf_control:not_seen  plasma_acid_depleted:not_seen  plasma_enrichplus:not_seen  plasma_magnet:not_seen  plasma_neat:not_seen  plasma_seer_xt:not_seen  plasma_neat:not_seen  csf_enrich150_astral30:not_seen  csf_enrich150_astral60:not_seen  csf_enrich150_eclipse:not_seen  csf_enrich500_astral30:not_seen  csf_enrich500_astral60:not_seen  csf_enrich500_eclipse:not_seen  csf_enrich50_astral30:not_seen  csf_enrich50_astral60:not_seen  csf_enrich50_eclipse:not_seen  csf_neat_astral30:not_seen  csf_neat_astral60:not_seen  csf_neat_eclipse:not_seen  brain_amygdala:not_seen  brain_amygdala_fractionated:not_seen  brain_cerebellar_cortex:not_seen  brain_cerebellar_cortex_fractionated:not_seen  brain_dlpfc:not_seen  brain_dlpfc_fractionated:not_seen  brain_hippocampus:not_seen  brain_hippocampus_fractionated:not_seen  brain_md_thalamus:not_seen  brain_md_thalamus_fractionated:not_seen  brain_striatum:not_seen  brain_striatum_fractionated:not_seen  brain_v1_cortex:not_seen  brain_v1_cortex_fractionated:not_seen  csf_control:not_seen  plasma_enrich:not_seen  plasma_neat:not_seen  plasma_pcan:not_seen  plasma_seer:not_seen  plasma_top14:not_seen  csf_control:not_seen  csf_control:not_seen  plasma_neat:not_seen  csf_soluble_control:not_seen  csf_control:not_seen  plasma_neat:not_seen  plasma_neat:not_seen  plasma_seer:not_seen  plasma_enrichplus:not_seen  plasma_magnet:not_seen  plasma_neat:not_seen  plasma_seer:not_seen  csf_control:not_seen  plasma_depleted_hirief_tmt:not_seen  adipose:not_seen  adrenal_gland:not_seen  appendix:not_seen  bone_marrow:not_seen  brain:not_seen  colon:not_seen  duodenum:not_seen  endometrium:not_seen  esophagus:not_seen  fallopian_tube:not_seen  gallbladder:not_seen  heart:not_seen  kidney:not_seen  liver:not_seen  lung:not_seen  lymph_node:not_seen  ovary:not_seen  pancreas:not_seen  placenta:not_seen  prostate:not_seen  rectum:not_seen  salivary_gland:not_seen  small_intestine:not_seen  smooth_muscle:not_seen  spleen:not_seen  stomach:not_seen  testis:not_seen  thyroid:not_seen  tonsil:not_seen  urinary_bladder:not_seen  whole_body:not_seen
+  no-peptide locked PRB1 P04280
+    csf_control:near_limit  plasma_acid_depleted:routine  plasma_enrichplus:not_seen  plasma_magnet:not_seen  plasma_neat:not_seen  plasma_seer_xt:routine  plasma_neat:not_seen  csf_enrich150_astral30:not_seen  csf_enrich150_astral60:not_seen  csf_enrich150_eclipse:not_seen  csf_enrich500_astral30:not_seen  csf_enrich500_astral60:not_seen  csf_enrich500_eclipse:not_seen  csf_enrich50_astral30:not_seen  csf_enrich50_astral60:not_seen  csf_enrich50_eclipse:not_seen  csf_neat_astral30:not_seen  csf_neat_astral60:not_seen  csf_neat_eclipse:not_seen  brain_amygdala:not_seen  brain_amygdala_fractionated:not_seen  brain_cerebellar_cortex:not_seen  brain_cerebellar_cortex_fractionated:not_seen  brain_dlpfc:not_seen  brain_dlpfc_fractionated:not_seen  brain_hippocampus:not_seen  brain_hippocampus_fractionated:not_seen  brain_md_thalamus:not_seen  brain_md_thalamus_fractionated:not_seen  brain_striatum:not_seen  brain_striatum_fractionated:not_seen  brain_v1_cortex:not_seen  brain_v1_cortex_fractionated:not_seen  csf_control:not_seen  plasma_enrich:shared_only  plasma_neat:not_seen  plasma_pcan:shared_only  plasma_seer:near_limit  plasma_top14:not_seen  csf_control:not_seen  csf_control:not_seen  plasma_neat:not_seen  csf_soluble_control:not_seen  csf_control:not_seen  plasma_neat:not_seen  plasma_neat:not_seen  plasma_seer:shared_only  plasma_enrichplus:shared_only  plasma_magnet:not_seen  plasma_neat:not_seen  plasma_seer:shared_only  csf_control:shared_only  plasma_depleted_hirief_tmt:near_limit  adipose:not_seen  adrenal_gland:not_seen  appendix:not_seen  bone_marrow:not_seen  brain:not_seen  colon:not_seen  duodenum:not_seen  endometrium:not_seen  esophagus:not_seen  fallopian_tube:not_seen  gallbladder:not_seen  heart:not_seen  kidney:not_seen  liver:not_seen  lung:not_seen  lymph_node:not_seen  ovary:not_seen  pancreas:not_seen  placenta:not_seen  prostate:not_seen  rectum:not_seen  salivary_gland:not_seen  small_intestine:not_seen  smooth_muscle:not_seen  spleen:not_seen  stomach:not_seen  testis:not_seen  thyroid:not_seen  tonsil:not_seen  urinary_bladder:not_seen  whole_body:not_seen
