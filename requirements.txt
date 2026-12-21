@@ -1,0 +1,10 @@
+# Python packages for the data-raw pipeline (the R package itself needs none of these)
+pandas
+numpy
+scipy
+pyarrow
+pyahocorasick
+openpyxl
+statsmodels
+scikit-learn
+requests
